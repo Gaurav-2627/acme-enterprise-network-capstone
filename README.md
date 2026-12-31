@@ -25,7 +25,8 @@ The project includes Layer 2 and Layer 3 technologies, network security mechanis
 - PCs and servers
 
 > **Topology diagram:**
-<img width="667" height="532" alt="image" src="https://github.com/user-attachments/assets/6fe39871-99b2-4fb0-b819-fa565277f06e" />
+<img width="698" height="559" alt="image" src="https://github.com/user-attachments/assets/f7c79cea-c86c-4d94-b577-9ba363322100" />
+<img width="708" height="559" alt="image" src="https://github.com/user-attachments/assets/2aa6794f-3fcf-4727-8ee6-20bb0448399b" />
 
 
 ## VLAN and IP Addressing

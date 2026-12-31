@@ -24,7 +24,8 @@ The project includes Layer 2 and Layer 3 technologies, network security mechanis
 - Cisco 2911 routers
 - PCs and servers
 
-> **Topology diagram:** A Packet Tracer topology screenshot will be added here.
+> **Topology diagram:** <img width="667" height="532" alt="image" src="https://github.com/user-attachments/assets/6fe39871-99b2-4fb0-b819-fa565277f06e" />
+
 
 ## VLAN and IP Addressing
 
